@@ -1,0 +1,15 @@
+[package]
+name = "nexus-security"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+chrono.workspace = true
+nexus-history = { path = "../nexus-history" }
+nexus-process = { path = "../nexus-process" }
+nexus-store = { path = "../nexus-store" }
+serde.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+uuid.workspace = true

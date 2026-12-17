@@ -1,0 +1,22 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+target/
+*.pdb
+*.log
+
+# Local OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local NEXUS Runtime Data & Secrets
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.env
+.env.*
+
+*.exe
+*.msi

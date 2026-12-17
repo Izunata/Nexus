@@ -1,0 +1,35 @@
+[workspace]
+members = [
+    "crates/nexus-ai",
+    "crates/nexus-core",
+    "crates/nexus-dev",
+    "crates/nexus-extensions",
+    "crates/nexus-history",
+    "crates/nexus-logs",
+    "crates/nexus-network",
+    "crates/nexus-process",
+    "crates/nexus-security",
+    "crates/nexus-store",
+    "crates/nexus-terminal",
+    "apps/desktop/src-tauri",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+
+[workspace.dependencies]
+chrono = { version = "0.4.46", features = ["serde"] }
+portable-pty = "0.9.0"
+regex = "1.13.2"
+rusqlite = { version = "0.44.0", default-features = false, features = ["bundled", "cache"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.11.3"
+thiserror = "2.0.21"
+tracing = "0.1.45"
+tracing-subscriber = { version = "0.3.24", features = ["env-filter"] }
+uuid = { version = "1.29.3", features = ["v4"] }
+windows-sys = { version = "0.61.2", features = ["Win32_Foundation", "Win32_NetworkManagement_IpHelper", "Win32_NetworkManagement_Ndis", "Win32_Networking_WinSock", "Win32_Security", "Win32_Security_Credentials", "Win32_System_Diagnostics_ToolHelp", "Win32_System_JobObjects", "Win32_System_Threading"] }

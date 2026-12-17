@@ -1,0 +1,16 @@
+[package]
+name = "nexus-store"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+chrono.workspace = true
+nexus-core = { path = "../nexus-core" }
+nexus-history = { path = "../nexus-history" }
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+uuid.workspace = true

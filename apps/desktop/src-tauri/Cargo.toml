@@ -1,0 +1,33 @@
+[package]
+name = "nexus-desktop"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "nexus_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+chrono.workspace = true
+nexus-ai = { path = "../../../crates/nexus-ai" }
+nexus-core = { path = "../../../crates/nexus-core" }
+nexus-dev = { path = "../../../crates/nexus-dev" }
+nexus-extensions = { path = "../../../crates/nexus-extensions" }
+nexus-history = { path = "../../../crates/nexus-history" }
+nexus-logs = { path = "../../../crates/nexus-logs" }
+nexus-network = { path = "../../../crates/nexus-network" }
+nexus-process = { path = "../../../crates/nexus-process" }
+nexus-security = { path = "../../../crates/nexus-security" }
+nexus-store = { path = "../../../crates/nexus-store" }
+nexus-terminal = { path = "../../../crates/nexus-terminal" }
+serde.workspace = true
+serde_json.workspace = true
+tauri = { version = "2", features = [] }
+tracing.workspace = true
+tracing-subscriber.workspace = true
+uuid.workspace = true
+windows-sys.workspace = true
